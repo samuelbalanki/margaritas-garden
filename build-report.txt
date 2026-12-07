@@ -1,0 +1,44 @@
+photo: dieffenbachia https://upload.wikimedia.org/wikipedia/commons/b/b1/Dumb_Cane_%28Dieffenbachia_%27Tropical_Snow%27%29.jpg
+  -> img/public-dieffenbachia.jpg (675, 1200) 141 KB
+photo: kalanchoe https://upload.wikimedia.org/wikipedia/commons/3/31/Kalanchoe_blossfeldiana_plant.jpg
+  -> img/public-kalanchoe.jpg (1200, 900) 188 KB
+photo: monstera https://upload.wikimedia.org/wikipedia/commons/8/8e/Indoor_Monstera_deliciosa.jpg
+  -> img/public-monstera.jpg (1200, 849) 79 KB
+photo: ficus https://upload.wikimedia.org/wikipedia/commons/0/09/Ficus-benjamina.jpg
+  -> img/public-ficus.jpg (900, 1200) 180 KB
+photo: jewel https://upload.wikimedia.org/wikipedia/commons/d/d7/Euphorbia_leuconeura.jpg
+  -> img/public-jewel.jpg (500, 716) 68 KB
+photo: bulb https://upload.wikimedia.org/wikipedia/commons/8/8c/Hippeastrum_%281%29.jpg
+  -> img/public-bulb.jpg (1200, 900) 146 KB
+photo: orchid https://upload.wikimedia.org/wikipedia/commons/7/77/Purple_and_white_orchid_in_a_black_pot.jpg
+  -> img/public-orchid.jpg (803, 1200) 99 KB
+photo: cactus https://upload.wikimedia.org/wikipedia/commons/4/4c/Acanthocereus_tetragonus_Cv.Fairy_Castle-1-R.M.Nagar-bengaluru-India.jpg
+  -> img/public-cactus.jpg (1036, 1200) 342 KB
+model revision: 239d591ffc13815a054492d3924966a76740dc01 licence tags: ['license:apache-2.0']
+species head file: species_dinov2_v12_int8.onnx
+sha256: 63fc7e20c9c6fd287dfa38322fa27d0f1c4f8cd84cd26c8bbad48685505a933e expected: 63fc7e20c9c6fd287dfa38322fa27d0f1c4f8cd84cd26c8bbad48685505a933e
+input pixel_values ['batch', 3, 224, 224] output logits ['batch', 110] labels 110
+onnxruntime-web-1.31.1.tgz
+core assets: 29
+BUILD RESULT: OK
+[0;93m2026-12-07 07:48:12.250405981 [W:onnxruntime:Default, device_discovery.cc:95 GetPciBusId] Skipping pci_bus_id for PCI path at "/sys/devices/LNXSYSTM:00/LNXSYBUS:00/ACPI0004:00/MSFT1000:00/5620e0c7-8062-4dce-aeb7-520c7ef76171" because filename "5620e0c7-8062-4dce-aeb7-520c7ef76171" did not match expected pattern of [0-9a-f]+:[0-9a-f]+:[0-9a-f]+[.][0-9a-f]+[m
+dieffenbachia  expect=dieffenbachia          top3=aglaonema 0.53, dieffenbachia 0.31, chinese-evergreen-red 0.01
+kalanchoe      expect=kalanchoe              top3=kalanchoe 0.85, swedish-ivy 0.04, jade-plant 0.01  ✓
+monstera       expect=monstera-deliciosa     top3=monstera-deliciosa 0.39, monstera-adansonii 0.15, purple-shamrock 0.04  ✓
+ficus          expect=weeping-fig            top3=weeping-fig 0.86, maidenhair-fern 0.01, english-ivy 0.01  ✓
+bulb           expect=amaryllis              top3=amaryllis 0.95, clivia 0.01, hibiscus 0.00  ✓
+orchid         expect=orchid-phalaenopsis    top3=orchid-phalaenopsis 0.55, lily-of-the-valley 0.03, cyclamen 0.02  ✓
+jewel          expect=None                   top3=croton 0.09, euphorbia-trigona 0.07, schefflera 0.07
+cactus         expect=None                   top3=haworthia-zebra 0.63, euphorbia-trigona 0.14, venus-flytrap 0.03
+
+bilinear resize (closer to browser canvas):
+dieffenbachia  aglaonema 0.52
+kalanchoe      kalanchoe-blossfeldiana 0.74
+monstera       monstera-deliciosa 0.34
+ficus          weeping-fig 0.79
+bulb           amaryllis 0.96
+orchid         orchid-phalaenopsis 0.61
+jewel          schefflera 0.10
+cactus         haworthia-zebra 0.66
+
+reference-photo sanity check: 5/6 recognisable plants correct (not an accuracy benchmark)
