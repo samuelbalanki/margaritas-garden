@@ -1,0 +1,90 @@
+[
+  {
+    "id": "dieffenbachia",
+    "name": "Dieffenbachia",
+    "title": "Dumb Cane (Dieffenbachia 'Tropical Snow').jpg",
+    "author": "Mokkie",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "source": "https://commons.wikimedia.org/wiki/File:Dumb_Cane_%28Dieffenbachia_%27Tropical_Snow%27%29.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/b/b1/Dumb_Cane_%28Dieffenbachia_%27Tropical_Snow%27%29.jpg",
+    "path": "img/public-dieffenbachia.jpg"
+  },
+  {
+    "id": "kalanchoe",
+    "name": "Kalanchoe",
+    "title": "Kalanchoe blossfeldiana plant.jpg",
+    "author": "Sabina Bajracharya",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "source": "https://commons.wikimedia.org/wiki/File:Kalanchoe_blossfeldiana_plant.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/3/31/Kalanchoe_blossfeldiana_plant.jpg",
+    "path": "img/public-kalanchoe.jpg"
+  },
+  {
+    "id": "monstera",
+    "name": "Monstera",
+    "title": "Indoor Monstera deliciosa.jpg",
+    "author": "kallerna",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "source": "https://commons.wikimedia.org/wiki/File:Indoor_Monstera_deliciosa.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/8/8e/Indoor_Monstera_deliciosa.jpg",
+    "path": "img/public-monstera.jpg"
+  },
+  {
+    "id": "ficus",
+    "name": "Weeping fig",
+    "title": "Ficus-benjamina.jpg",
+    "author": "Darsie (colour correction: MPF)",
+    "license": "Public domain",
+    "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "source": "https://commons.wikimedia.org/wiki/File:Ficus-benjamina.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/0/09/Ficus-benjamina.jpg",
+    "path": "img/public-ficus.jpg"
+  },
+  {
+    "id": "jewel",
+    "name": "Madagascar jewel",
+    "title": "Euphorbia leuconeura.jpg",
+    "author": "Htm",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "source": "https://commons.wikimedia.org/wiki/File:Euphorbia_leuconeura.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/d/d7/Euphorbia_leuconeura.jpg",
+    "path": "img/public-jewel.jpg"
+  },
+  {
+    "id": "bulb",
+    "name": "Amaryllis (example; tentative ID)",
+    "title": "Hippeastrum (1).jpg",
+    "author": "Swaminathan",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+    "source": "https://commons.wikimedia.org/wiki/File:Hippeastrum_%281%29.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/8/8c/Hippeastrum_%281%29.jpg",
+    "path": "img/public-bulb.jpg"
+  },
+  {
+    "id": "orchid",
+    "name": "Moth orchid",
+    "title": "Purple and white orchid in a black pot.jpg",
+    "author": "George E. Koronaios",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "source": "https://commons.wikimedia.org/wiki/File:Purple_and_white_orchid_in_a_black_pot.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/7/77/Purple_and_white_orchid_in_a_black_pot.jpg",
+    "path": "img/public-orchid.jpg"
+  },
+  {
+    "id": "cactus",
+    "name": "Columnar cactus (example; tentative ID)",
+    "title": "Acanthocereus tetragonus Cv.Fairy Castle-1-R.M.Nagar-bengaluru-India.jpg",
+    "author": "Yercaud-elango",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "source": "https://commons.wikimedia.org/wiki/File:Acanthocereus_tetragonus_Cv.Fairy_Castle-1-R.M.Nagar-bengaluru-India.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/4/4c/Acanthocereus_tetragonus_Cv.Fairy_Castle-1-R.M.Nagar-bengaluru-India.jpg",
+    "path": "img/public-cactus.jpg"
+  }
+]
