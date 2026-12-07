@@ -1,9 +1,9 @@
-dieffenbachia  expect=dieffenbachia          top3=aglaonema 0.53, dieffenbachia 0.31, chinese-evergreen-red 0.01
+dieffenbachia  expect=dieffenbachia          top3=aglaonema 0.50, dieffenbachia 0.33, chinese-evergreen-red 0.01
 kalanchoe      expect=kalanchoe              top3=kalanchoe 0.85, swedish-ivy 0.04, jade-plant 0.01  ✓
-monstera       expect=monstera-deliciosa     top3=monstera-deliciosa 0.39, monstera-adansonii 0.15, purple-shamrock 0.04  ✓
-ficus          expect=weeping-fig            top3=weeping-fig 0.86, maidenhair-fern 0.01, english-ivy 0.01  ✓
+monstera       expect=monstera-deliciosa     top3=monstera-deliciosa 0.40, monstera-adansonii 0.16, money-tree 0.04  ✓
+ficus          expect=weeping-fig            top3=weeping-fig 0.87, maidenhair-fern 0.01, christmas-cactus 0.01  ✓
 bulb           expect=amaryllis              top3=amaryllis 0.95, clivia 0.01, hibiscus 0.00  ✓
-orchid         expect=orchid-phalaenopsis    top3=orchid-phalaenopsis 0.55, lily-of-the-valley 0.03, cyclamen 0.02  ✓
-jewel          expect=None                   top3=croton 0.09, euphorbia-trigona 0.07, schefflera 0.07
-cactus         expect=None                   top3=haworthia-zebra 0.63, euphorbia-trigona 0.14, venus-flytrap 0.03
+orchid         expect=orchid-phalaenopsis    top3=orchid-phalaenopsis 0.55, lily-of-the-valley 0.03, begonia-maculata 0.02  ✓
+jewel          expect=None                   top3=hibiscus 0.09, euphorbia-trigona 0.09, croton 0.08
+cactus         expect=None                   top3=haworthia-zebra 0.58, euphorbia-trigona 0.17, venus-flytrap 0.03
 5/6
