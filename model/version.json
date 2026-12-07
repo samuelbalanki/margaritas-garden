@@ -1,0 +1,20 @@
+{
+  "version": "1.2.0",
+  "min_app_version": "0.1.0",
+  "files": {
+    "config.json": {
+      "bytes": 5710,
+      "sha256": "84b1483e4ba51b833fc40129d96d55dfea9f8a61378f8f5261ffcfc2ce4a7c2e"
+    },
+    "species_dinov2_v12_int8.onnx": {
+      "bytes": 23889401,
+      "sha256": "63fc7e20c9c6fd287dfa38322fa27d0f1c4f8cd84cd26c8bbad48685505a933e"
+    },
+    "disease_mobilenetv2_fp32.onnx": {
+      "bytes": 9227018,
+      "sha256": "ba19b7c2717ee1efcfc66fbca72487a43d8cd0500eb3af2100c5da7987dc08ed"
+    }
+  },
+  "total_bytes": 33122129,
+  "changelog": "110-class DINOv2; baked pos-embeddings (no Resize) + MatMul-only int8 for mobile ORT."
+}

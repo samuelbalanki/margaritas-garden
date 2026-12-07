@@ -8,7 +8,18 @@
     "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
     "source": "https://commons.wikimedia.org/wiki/File:Dumb_Cane_%28Dieffenbachia_%27Tropical_Snow%27%29.jpg",
     "url": "https://upload.wikimedia.org/wikipedia/commons/b/b1/Dumb_Cane_%28Dieffenbachia_%27Tropical_Snow%27%29.jpg",
-    "path": "img/public-dieffenbachia.jpg"
+    "path": "img/public-dieffenbachia.jpg",
+    "originalSize": [
+      2204,
+      3920
+    ],
+    "sha256": "51db35d5b738ca7bd9bf942c0692d6977ab8cb08f8aa731f46c5ea06bd77166c",
+    "bytes": 144931,
+    "size": [
+      675,
+      1200
+    ],
+    "modified": "Resized to 675×1200 px and re-compressed (JPEG q82)."
   },
   {
     "id": "kalanchoe",
@@ -19,7 +30,18 @@
     "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
     "source": "https://commons.wikimedia.org/wiki/File:Kalanchoe_blossfeldiana_plant.jpg",
     "url": "https://upload.wikimedia.org/wikipedia/commons/3/31/Kalanchoe_blossfeldiana_plant.jpg",
-    "path": "img/public-kalanchoe.jpg"
+    "path": "img/public-kalanchoe.jpg",
+    "originalSize": [
+      4608,
+      3456
+    ],
+    "sha256": "302d5d5c29ea0e439dd0669bb17adb19fad141941e43623ed2e6ac8e124aa6bb",
+    "bytes": 192738,
+    "size": [
+      1200,
+      900
+    ],
+    "modified": "Resized to 1200×900 px and re-compressed (JPEG q82)."
   },
   {
     "id": "monstera",
@@ -30,7 +52,18 @@
     "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
     "source": "https://commons.wikimedia.org/wiki/File:Indoor_Monstera_deliciosa.jpg",
     "url": "https://upload.wikimedia.org/wikipedia/commons/8/8e/Indoor_Monstera_deliciosa.jpg",
-    "path": "img/public-monstera.jpg"
+    "path": "img/public-monstera.jpg",
+    "originalSize": [
+      3900,
+      2760
+    ],
+    "sha256": "773a1b3d748150fb85ab72bc001993b7e847c27d841b874b8312f399e6070545",
+    "bytes": 81785,
+    "size": [
+      1200,
+      849
+    ],
+    "modified": "Resized to 1200×849 px and re-compressed (JPEG q82)."
   },
   {
     "id": "ficus",
@@ -41,7 +74,18 @@
     "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
     "source": "https://commons.wikimedia.org/wiki/File:Ficus-benjamina.jpg",
     "url": "https://upload.wikimedia.org/wikipedia/commons/0/09/Ficus-benjamina.jpg",
-    "path": "img/public-ficus.jpg"
+    "path": "img/public-ficus.jpg",
+    "originalSize": [
+      2448,
+      3264
+    ],
+    "sha256": "658c33bee630368e86f965fc369ead7a82394b9b46394aafa0b4f1d30671f336",
+    "bytes": 184995,
+    "size": [
+      900,
+      1200
+    ],
+    "modified": "Resized to 900×1200 px and re-compressed (JPEG q82)."
   },
   {
     "id": "jewel",
@@ -52,7 +96,18 @@
     "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
     "source": "https://commons.wikimedia.org/wiki/File:Euphorbia_leuconeura.jpg",
     "url": "https://upload.wikimedia.org/wikipedia/commons/d/d7/Euphorbia_leuconeura.jpg",
-    "path": "img/public-jewel.jpg"
+    "path": "img/public-jewel.jpg",
+    "originalSize": [
+      500,
+      716
+    ],
+    "sha256": "bd1712bd4dbbb28d2b8d7b8bede3107c333ccd1144b9d0a668c27f96ab2984f0",
+    "bytes": 69936,
+    "size": [
+      500,
+      716
+    ],
+    "modified": "Resized to 500×716 px and re-compressed (JPEG q82)."
   },
   {
     "id": "bulb",
@@ -63,7 +118,18 @@
     "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
     "source": "https://commons.wikimedia.org/wiki/File:Hippeastrum_%281%29.jpg",
     "url": "https://upload.wikimedia.org/wikipedia/commons/8/8c/Hippeastrum_%281%29.jpg",
-    "path": "img/public-bulb.jpg"
+    "path": "img/public-bulb.jpg",
+    "originalSize": [
+      3648,
+      2736
+    ],
+    "sha256": "aa6dded45e97987ace7f3ff067cbe0ddb78470de36e5f8f2a885b5c0c0d2e736",
+    "bytes": 150334,
+    "size": [
+      1200,
+      900
+    ],
+    "modified": "Resized to 1200×900 px and re-compressed (JPEG q82)."
   },
   {
     "id": "orchid",
@@ -74,7 +140,18 @@
     "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
     "source": "https://commons.wikimedia.org/wiki/File:Purple_and_white_orchid_in_a_black_pot.jpg",
     "url": "https://upload.wikimedia.org/wikipedia/commons/7/77/Purple_and_white_orchid_in_a_black_pot.jpg",
-    "path": "img/public-orchid.jpg"
+    "path": "img/public-orchid.jpg",
+    "originalSize": [
+      2870,
+      4289
+    ],
+    "sha256": "6050abbcd18fd080e94345cdd9d64b708b0a32a4c945e0702c3a0b0e4420b16c",
+    "bytes": 101459,
+    "size": [
+      803,
+      1200
+    ],
+    "modified": "Resized to 803×1200 px and re-compressed (JPEG q82)."
   },
   {
     "id": "cactus",
@@ -85,6 +162,17 @@
     "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
     "source": "https://commons.wikimedia.org/wiki/File:Acanthocereus_tetragonus_Cv.Fairy_Castle-1-R.M.Nagar-bengaluru-India.jpg",
     "url": "https://upload.wikimedia.org/wikipedia/commons/4/4c/Acanthocereus_tetragonus_Cv.Fairy_Castle-1-R.M.Nagar-bengaluru-India.jpg",
-    "path": "img/public-cactus.jpg"
+    "path": "img/public-cactus.jpg",
+    "originalSize": [
+      1800,
+      2085
+    ],
+    "sha256": "feb68c08064284b8bdbf062edd3c84baa6a47c0c46247ce32a4d28bf1cacd601",
+    "bytes": 350887,
+    "size": [
+      1036,
+      1200
+    ],
+    "modified": "Resized to 1036×1200 px and re-compressed (JPEG q82)."
   }
 ]

@@ -8,7 +8,7 @@
    - Only caches starting with "margaritas-garden-" are ever touched (shared GitHub Pages origin). */
 const VERSION = '3.0.0';
 const CORE = 'margaritas-garden-core-' + VERSION;
-const ASSETS = /*ASSETS*/["./", "./index.html", "./style.css", "./data.js", "./recognize.js", "./app.js", "./manifest.webmanifest", "./icon-192.png", "./icon-512.png", "./apple-touch-icon.png", "./credits.html", "./img/bulb.svg", "./img/cactus.svg", "./img/dieffenbachia.svg", "./img/ficus.svg", "./img/jewel.svg", "./img/kalanchoe.svg", "./img/monstera.svg", "./img/orchid.svg", "./img/unknown.svg"];
+const ASSETS = /*ASSETS*/["./", "./index.html", "./style.css", "./data.js", "./recognize.js", "./app.js", "./manifest.webmanifest", "./icon-192.png", "./icon-512.png", "./apple-touch-icon.png", "./credits.html", "./img/bulb.svg", "./img/cactus.svg", "./img/dieffenbachia.svg", "./img/ficus.svg", "./img/jewel.svg", "./img/kalanchoe.svg", "./img/monstera.svg", "./img/orchid.svg", "./img/public-bulb.jpg", "./img/public-cactus.jpg", "./img/public-dieffenbachia.jpg", "./img/public-ficus.jpg", "./img/public-jewel.jpg", "./img/public-kalanchoe.jpg", "./img/public-monstera.jpg", "./img/public-orchid.jpg", "./img/unknown.svg", "./model/manifest.json"];
 
 self.addEventListener('install', e => {
   e.waitUntil((async () => {
